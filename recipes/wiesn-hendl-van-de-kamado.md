@@ -31,9 +31,9 @@ Een hele kip in de stijl van een Wiesn-Hendl, rechtop gegaard op een chicken sit
 ## Ingrediënten
 
 - 1 hele kip van ongeveer 1,3 tot 1,6 kg
-- 14 g fijn zout
-- 1 1/2 theelepel zoet paprikapoeder
-- 1/2 theelepel zwarte peper
+- 1 eetlepel zout
+- 2 eetlepels zoet paprikapoeder
+- 2 eetlepels zwarte peper
 - 60 tot 70 g roomboter
 - 1 handje platte peterselie
 - 450 g voorgegaarde krieltjes
