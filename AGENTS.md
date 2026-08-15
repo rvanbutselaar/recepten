@@ -30,4 +30,4 @@ When changing the importer, test it against a public recipe page and verify the 
 
 ## Commits and Pull Requests
 
-Work directly on the `main` branch; do not create feature branches. Use semantic commit subjects such as `feat: import pulled-pork recipe` or `fix: preserve recipe yield`. Pull requests should explain the user-visible change, list validation performed, and include source URLs for added recipes. Add screenshots only when they clarify rendered Markdown or image issues.
+After adding or editing a recipe, aks the user if the changes can be committed and pushed. Work directly on the `main` branch; do not create feature branches. Use semantic commit subjects such as `feat: import pulled-pork recipe` or `fix: preserve recipe yield`. Pull requests should explain the user-visible change, list validation performed, and include source URLs for added recipes. Add screenshots only when they clarify rendered Markdown or image issues.
