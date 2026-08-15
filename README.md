@@ -14,4 +14,5 @@ Een verzameling recepten voor de Kamado.
 - [Pulled pork low & slow](recipes/pulled-pork-low-slow.md)
 - [Shotgun Shells/ Gevulde Canneloni BBQ recept](recipes/shotgun-shells-gevulde-canneloni-bbq-recept.md)
 - [Snoeppaprika poppers voor een kinderfeestje](recipes/snoeppaprika-poppers-voor-een-kinderfeestje.md)
+- [Oktoberfest-stijl kip met krieltjes op de kamado](recipes/wiesn-hendl-van-de-kamado.md)
 <!-- recipes-index:end -->
